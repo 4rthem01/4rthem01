@@ -44,15 +44,6 @@ Data Collection → Data Cleaning → EDA → Modeling → Evaluation → Visual
 
 ---
 
-## 📈 GitHub Stats  
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?4rthem01=4rthem01&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?4rthem01=4rthem01&layout=compact&theme=tokyonight" />
-</p>
-
----
-
 ## 🌱 Currently Learning  
 
 - Advanced Data Analytics  
